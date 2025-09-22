@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+#result {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f9f9f9;
+  line-height: 1.5;
+}
+
+#result ul {
+  padding-left: 20px;
+}
+
+#result li {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+#result li b {
+  color: #d32f2f; /* red highlight for error message */
+}
+
+button {
+  padding: 10px 22px;
+  font-size: 16px;
+  margin: 8px 8px 0 0;
+  border: none;
+  border-radius: 5px;
+  background: #0078d7;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: #005fa3;
+  transform: translateY(-2px) scale(1.04);
+}
+
+textarea {
+  width: 100%;
+  max-width: 600px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  resize: vertical;
+}

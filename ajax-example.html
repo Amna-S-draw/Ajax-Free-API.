@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJAX Example with Grammar Check</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>AJAX Example Page</h1>
+
+  <!-- Existing demo buttons -->
+  <button onclick="fetchUser()">Get Random User</button>
+  <button onclick="fetchPost()">Get Random Post</button>
+  <button onclick="fetchPosts()">Get Posts List</button>
+  <button onclick="fetchNamazTimes()">Get Namaz Times (Islamabad)</button>
+  <button onclick="fetchLocalFile()">Read Local File</button>
+  <button onclick="checkGrammar()">Check Grammar</button>
+  <button onclick="fetchAdvice()">Get Random Advice</button>
+  <!-- <button onclick="fetchJoke()">Get Random Joke</button> -->
+
+  <hr>
+
+  <!-- Grammar Check Section -->
+  <h2>Grammar Check</h2>
+  <textarea id="textInput" rows="4" cols="50" placeholder="Type your text here..."></textarea><br>
+
+  
+
+  <div id="result">Result will appear here...</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
