@@ -2,32 +2,29 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AJAX Example with Grammar Check</title>
+  <title>API Demo with Axios</title>
   <link rel="stylesheet" href="style.css">
+  <!-- Axios CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
 </head>
 <body>
-  <h1>AJAX Example Page</h1>
 
-  <!-- Existing demo buttons -->
-  <button onclick="fetchUser()">Get Random User</button>
-  <button onclick="fetchPost()">Get Random Post</button>
-  <button onclick="fetchPosts()">Get Posts List</button>
-  <button onclick="fetchNamazTimes()">Get Namaz Times (Islamabad)</button>
-  <button onclick="fetchLocalFile()">Read Local File</button>
-  <button onclick="checkGrammar()">Check Grammar</button>
-  <button onclick="fetchAdvice()">Get Random Advice</button>
-  <!-- <button onclick="fetchJoke()">Get Random Joke</button> -->
+  <h2>🌐 API Demo with Axios</h2>
 
-  <hr>
+  <div class="button-group">
+    <button onclick="fetchLocalFile()">📄 Load Local File</button>
+    <button onclick="fetchNamazTimes()">🕌 Namaz Times</button>
+    <button onclick="fetchPosts()">📝 Get Posts</button>
+    <button onclick="fetchPost()">📌 Get Random Post</button>
+    <button onclick="fetchUser()">👤 Get User</button>
+    <button onclick="fetchAdvice()">💡 Get Advice</button>
+  </div>
 
-  <!-- Grammar Check Section -->
-  <h2>Grammar Check</h2>
-  <textarea id="textInput" rows="4" cols="50" placeholder="Type your text here..."></textarea><br>
+  <h3>✍️ Grammar Check</h3>
+  <textarea id="grammarInput" placeholder="Type your text here..."></textarea><br>
+  <button onclick="checkGrammar()">✅ Check Grammar</button>
 
-  
-
-  <div id="result">Result will appear here...</div>
+  <div id="result"></div>
 
   <script src="script.js"></script>
 </body>
